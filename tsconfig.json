@@ -34,5 +34,8 @@
   "buildOnSave": false,
   "awesomeTypescriptLoaderOptions": {
     "forkChecker": false
+  },
+  "angularCompilerOptions": {
+    "genDir": "compiled"
   }
 }
